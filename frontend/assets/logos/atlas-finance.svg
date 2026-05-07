@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 44" role="img" aria-label="Atlas Finance">
+  <text x="4" y="29" font-size="22" font-family="Georgia, serif" fill="#17384e">Atlas Finance</text>
+  <rect x="164" y="9" width="36" height="26" rx="6" fill="#f2d596"/>
+  <path d="M174 26h16M174 19h16" stroke="#0f3a56" stroke-width="2"/>
+</svg>

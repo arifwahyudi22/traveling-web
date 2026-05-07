@@ -1,0 +1,28 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900' role='img' aria-label='Australia Coastal Family Drive'>
+  <defs>
+    <linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'>
+      <stop offset='0%' stop-color='#112533'/>
+      <stop offset='58%' stop-color='#2c6f82'/>
+      <stop offset='100%' stop-color='#c9e6ef'/>
+    </linearGradient>
+    <radialGradient id='glow' cx='82%' cy='18%' r='52%'>
+      <stop offset='0%' stop-color='rgba(255,255,255,0.48)'/>
+      <stop offset='100%' stop-color='rgba(255,255,255,0)'/>
+    </radialGradient>
+  </defs>
+  <rect width='1600' height='900' fill='url(#bg)'/>
+  <rect width='1600' height='900' fill='url(#glow)'/>
+  <g opacity='0.20'>
+    <circle cx='250' cy='720' r='280' fill='rgba(255,255,255,0.22)'/>
+    <circle cx='1420' cy='120' r='250' fill='rgba(255,255,255,0.20)'/>
+  </g>
+  <g opacity='0.18' stroke='rgba(255,255,255,0.55)' fill='none'>
+    <path d='M0 640 C 300 560, 620 760, 960 620 C 1220 520, 1420 620, 1600 560' stroke-width='4'/>
+    <path d='M0 700 C 260 640, 540 790, 880 700 C 1180 620, 1380 710, 1600 660' stroke-width='3'/>
+  </g>
+  <g fill='rgba(255,255,255,0.95)'>
+    <text x='110' y='690' font-size='34' font-family='Manrope, Arial, sans-serif' letter-spacing='5'>ASTERIA VOYAGE SIGNATURE</text>
+    <text x='110' y='770' font-size='86' font-weight='700' font-family='Cormorant Garamond, Georgia, serif'>Australia Coastal Family Drive</text>
+    <text x='112' y='826' font-size='30' font-family='Manrope, Arial, sans-serif' letter-spacing='3' opacity='0.92'>Coastline  Wildlife  Family</text>
+  </g>
+</svg>

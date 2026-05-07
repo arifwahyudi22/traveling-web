@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Detail Paket | Asteria Voyage</title>
+  <meta name="description" content="Detail paket premium Asteria Voyage dengan itinerary, fasilitas, dan form booking langsung." />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <link rel="canonical" href="https://asteriavoyage.id/package-detail.html" />
+  <meta property="og:title" id="packageOgTitle" content="Detail Paket | Asteria Voyage" />
+  <meta property="og:description" id="packageOgDesc" content="Lihat detail lengkap paket dan booking langsung dengan concierge Asteria Voyage." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://asteriavoyage.id/package-detail.html" />
+  <meta property="og:image" id="packageOgImage" content="assets/images/real/cover-italian-grand-romance.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="manifest" href="site.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="announcement">
+      <p id="packageAnnouncement">Paket premium tersedia dengan jadwal fleksibel sepanjang 2026.</p>
+      <a href="#lead">Booking Sekarang</a>
+    </div>
+
+    <div class="nav-shell">
+      <a class="brand" href="index.html" aria-label="Asteria Voyage">
+        <img class="brand-mark-img" src="assets/logos/asteria-mark.svg" alt="" aria-hidden="true" />
+        <img class="brand-wordmark-img" src="assets/logos/asteria-wordmark.svg" alt="Asteria Voyage" />
+      </a>
+
+      <nav class="nav" aria-label="Navigasi utama">
+        <a href="index.html">Home</a>
+        <a href="journeys.html">Paket</a>
+        <a href="index.html#services">Layanan</a>
+        <a href="index.html#faq">FAQ</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-ghost" type="button" data-whatsapp-trigger="true">Konsultasi</button>
+        <a class="btn btn-ghost" href="admin.html">Admin</a>
+        <a class="btn btn-primary" href="#lead">Booking Paket</a>
+      </div>
+
+      <button class="mobile-toggle" id="mobileToggle" type="button" aria-label="Buka menu">Menu</button>
+    </div>
+
+    <nav class="mobile-menu" id="mobileMenu" hidden aria-label="Navigasi mobile">
+      <a href="index.html">Home</a>
+      <a href="journeys.html">Paket</a>
+      <a href="index.html#services">Layanan</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="admin.html">Admin</a>
+      <a class="btn btn-primary" href="#lead">Booking Paket</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="package-hero">
+      <div class="package-hero-image" id="packageHeroImage"></div>
+      <div class="container package-hero-content">
+        <p class="eyebrow" id="packageKicker">Signature Package</p>
+        <h1 id="packageTitle">Italian Grand Romance</h1>
+        <p id="packageRoute">9 Hari 8 Malam | Venice - Florence - Amalfi Coast</p>
+        <div class="package-meta" id="packageMeta"></div>
+      </div>
+    </section>
+
+    <section class="section package-showcase">
+      <div class="container package-showcase-grid">
+        <article class="gallery-card reveal" data-reveal="up">
+          <div class="gallery-head">
+            <p class="section-kicker">Visual Journey</p>
+            <h2>Preview suasana perjalanan Anda.</h2>
+          </div>
+
+          <div class="package-gallery" id="packageGallery">
+            <button class="gallery-nav prev" id="galleryPrev" type="button" aria-label="Slide sebelumnya">&#10094;</button>
+            <div class="gallery-track" id="galleryTrack"></div>
+            <button class="gallery-nav next" id="galleryNext" type="button" aria-label="Slide berikutnya">&#10095;</button>
+          </div>
+          <div class="gallery-dots" id="galleryDots" aria-label="Navigasi gallery"></div>
+        </article>
+
+        <article class="signal-card reveal" data-reveal="left">
+          <p class="section-kicker">Experience Signals</p>
+          <h2>Ringkasan eksekusi paket.</h2>
+          <ul class="signal-list" id="packageSignals"></ul>
+          <div class="signal-actions">
+            <a class="btn btn-primary" href="#lead">Booking Paket Ini</a>
+            <a class="btn btn-ghost" href="index.html#personal-booking">Booking Personal</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container detail-layout">
+        <div class="detail-content">
+          <article class="detail-card reveal" data-reveal="up">
+            <h2>Highlight Experience</h2>
+            <ul class="detail-list" id="packageHighlights"></ul>
+          </article>
+
+          <article class="detail-card reveal" data-reveal="up">
+            <h2>Outline Itinerary</h2>
+            <div class="timeline-cards" id="packageItinerary"></div>
+          </article>
+
+          <article class="detail-card reveal" data-reveal="up">
+            <h2>Termasuk Dalam Paket</h2>
+            <ul class="detail-list two-col" id="packageIncludes"></ul>
+          </article>
+
+          <article class="detail-card reveal" data-reveal="up">
+            <h2>Upgrade Opsional</h2>
+            <ul class="detail-list two-col" id="packageUpgrades"></ul>
+          </article>
+
+          <article class="detail-card reveal" data-reveal="up">
+            <h2>Cocok Untuk</h2>
+            <ul class="detail-list" id="packageIdeal"></ul>
+          </article>
+        </div>
+
+        <aside class="detail-sidebar reveal" id="lead" data-reveal="left">
+          <div class="sidebar-card">
+            <p class="section-kicker">Book This Journey</p>
+            <h3 id="bookingCardTitle">Request Proposal</h3>
+            <p id="bookingCardDesc">Isi singkat kebutuhan Anda, kami kirim proposal lengkap via WhatsApp dan email.</p>
+
+            <form class="quick-lead-form" id="packageBookingForm" data-lead-form="true" data-booking-form="true" data-booking-type="package_booking" data-form-type="package_booking" data-whatsapp="628119001120" data-api-endpoint="/api/leads">
+              <input type="hidden" name="nama_paket" id="bookingPackageName" value="" />
+              <input type="hidden" name="slug_paket" id="bookingPackageSlug" value="" />
+              <div class="field">
+                <label for="detail_name">Nama</label>
+                <input id="detail_name" name="nama" type="text" required />
+              </div>
+              <div class="field">
+                <label for="detail_wa">WhatsApp</label>
+                <input id="detail_wa" name="whatsapp" type="tel" required />
+              </div>
+              <div class="field">
+                <label for="detail_date">Rencana keberangkatan</label>
+                <input id="detail_date" name="tanggal" type="month" required />
+              </div>
+              <div class="field full">
+                <label for="detail_note">Catatan personal</label>
+                <input id="detail_note" name="catatan" type="text" placeholder="Preferensi hotel, gaya perjalanan, kebutuhan keluarga, dll" />
+              </div>
+              <button class="btn btn-primary booking-submit" type="submit">Booking Sekarang</button>
+            </form>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal" data-reveal="up">
+          <p class="section-kicker">Also Explore</p>
+          <h2>Paket lain yang mungkin cocok dengan preferensi Anda.</h2>
+        </div>
+        <div class="catalog-grid" id="relatedPackages"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html" aria-label="Asteria Voyage">
+          <img class="brand-mark-img" src="assets/logos/asteria-mark.svg" alt="" aria-hidden="true" />
+          <img class="brand-wordmark-img" src="assets/logos/asteria-wordmark.svg" alt="Asteria Voyage" />
+        </a>
+        <p>Premium tour & travel architect untuk leisure, honeymoon, family, dan corporate journey.</p>
+      </div>
+      <div>
+        <h3>Pages</h3>
+        <a href="index.html">Home</a>
+        <a href="journeys.html">Signature Journeys</a>
+      </div>
+      <div>
+        <h3>Kontak</h3>
+        <p>+62 21 5091 8801</p>
+        <p>concierge@asteriavoyage.id</p>
+      </div>
+      <div>
+        <h3>Need Custom Trip?</h3>
+        <p><a href="index.html#personal-booking">Booking Personal</a></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <small>&copy; 2026 Asteria Voyage. All rights reserved.</small>
+      <small>Terms & Privacy</small>
+    </div>
+  </footer>
+
+  <script src="package-detail.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
+

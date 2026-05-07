@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Signature Journeys | Asteria Voyage</title>
+  <meta name="description" content="Eksplor koleksi paket premium Asteria Voyage: honeymoon, family luxury escape, corporate executive journey, dan custom curated itinerary." />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <link rel="canonical" href="https://asteriavoyage.id/journeys.html" />
+  <meta property="og:title" content="Signature Journeys | Asteria Voyage" />
+  <meta property="og:description" content="Paket tour premium dengan pengalaman personal, concierge 24/7, dan itinerary yang dirancang detail." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://asteriavoyage.id/journeys.html" />
+  <meta property="og:image" content="assets/images/real/cover-mediterranean-yacht-week.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="manifest" href="site.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Signature Journeys",
+      "url": "https://asteriavoyage.id/journeys.html",
+      "description": "Koleksi paket tour premium Asteria Voyage"
+    }
+  </script>
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="announcement">
+      <p>Paket baru Summer 2026 sudah tersedia dengan penawaran early access.</p>
+      <a href="index.html#booking">Konsultasi</a>
+    </div>
+
+    <div class="nav-shell">
+      <a class="brand" href="index.html" aria-label="Asteria Voyage">
+          <img class="brand-mark-img" src="assets/logos/asteria-mark.svg" alt="" aria-hidden="true" />
+          <img class="brand-wordmark-img" src="assets/logos/asteria-wordmark.svg" alt="Asteria Voyage" />
+        </a>
+
+      <nav class="nav" aria-label="Navigasi utama">
+        <a href="index.html#destinations">Destinasi</a>
+        <a href="journeys.html">Paket</a>
+        <a href="index.html#services">Layanan</a>
+        <a href="index.html#testimonials">Testimoni</a>
+        <a href="index.html#faq">FAQ</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-ghost" type="button" data-whatsapp-trigger="true">Konsultasi</button>
+        <a class="btn btn-ghost" href="admin.html">Admin</a>
+        <a class="btn btn-primary" href="index.html#booking">Rancang Perjalanan</a>
+      </div>
+
+      <button class="mobile-toggle" id="mobileToggle" type="button" aria-label="Buka menu">Menu</button>
+    </div>
+
+    <nav class="mobile-menu" id="mobileMenu" hidden aria-label="Navigasi mobile">
+      <a href="index.html#destinations">Destinasi</a>
+      <a href="journeys.html">Paket</a>
+      <a href="index.html#services">Layanan</a>
+      <a href="index.html#testimonials">Testimoni</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="admin.html">Admin</a>
+      <a class="btn btn-primary" href="index.html#booking">Rancang Perjalanan</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="inner-hero reveal show">
+      <div class="container inner-hero-shell">
+        <p class="eyebrow">Signature Journeys</p>
+        <h1>Koleksi paket premium siap dieksekusi dan tetap bisa full-custom.</h1>
+        <p>Setiap perjalanan didesain untuk traveler yang mengutamakan detail, efisiensi waktu, dan pengalaman berkelas.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal" data-reveal="up">
+          <p class="section-kicker">Best Curated Programs</p>
+          <h2>Pilih paket yang paling sesuai karakter perjalanan Anda.</h2>
+        </div>
+
+        <div class="finder-shell reveal" data-reveal="up">
+          <div class="finder-head">
+            <h3>Smart Journey Finder</h3>
+            <p>Filter cepat berdasarkan region, tipe perjalanan, dan rentang budget.</p>
+          </div>
+          <form class="finder-form" id="journeyFinder">
+            <div class="field">
+              <label for="finder_region">Region</label>
+              <select id="finder_region" name="region">
+                <option value="all">Semua Region</option>
+                <option value="europe">Europe</option>
+                <option value="asia">Asia</option>
+                <option value="middle-east">Middle East</option>
+                <option value="oceania">Oceania</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="finder_type">Tipe Trip</label>
+              <select id="finder_type" name="trip_type">
+                <option value="all">Semua Tipe</option>
+                <option value="honeymoon">Honeymoon</option>
+                <option value="family">Family</option>
+                <option value="corporate">Corporate</option>
+                <option value="faith">Faith Journey</option>
+                <option value="ultra-private">Ultra Private</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="finder_budget">Budget</label>
+              <select id="finder_budget" name="budget">
+                <option value="all">Semua Budget</option>
+                <option value="25">sampai 25 jt</option>
+                <option value="50">25-50 jt</option>
+                <option value="80">50-80 jt</option>
+                <option value="999">80 jt+</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="finder_days">Durasi</label>
+              <select id="finder_days" name="days">
+                <option value="all">Semua Durasi</option>
+                <option value="5">5 hari</option>
+                <option value="7">7 hari</option>
+                <option value="9">9 hari</option>
+                <option value="10">10+ hari</option>
+              </select>
+            </div>
+            <button type="button" class="btn btn-ghost finder-reset" id="finderReset">Reset</button>
+          </form>
+          <p class="finder-result">Menampilkan <strong id="finderCount">8</strong> paket</p>
+        </div>
+
+        <div class="catalog-grid">
+          <article class="catalog-card reveal" data-reveal="up" data-region="europe" data-type="honeymoon" data-budget="52" data-days="9" data-package="Italian Grand Romance">
+            <img src="assets/images/real/cover-italian-grand-romance.jpg" alt="Italy luxury travel" loading="lazy" />
+            <div class="catalog-body">
+              <span class="catalog-tag">Honeymoon / Couple</span>
+              <h3>Italian Grand Romance</h3>
+              <p>Venice - Florence - Amalfi Coast dengan private chauffeur, boutique villa, dan curated dining reservation.</p>
+              <div class="catalog-foot">
+                <strong>Mulai Rp 52.000.000</strong>
+                <a class="btn btn-ghost" href="package-detail.html?slug=italian-grand-romance">Detail Paket</a>
+                <a class="btn btn-primary btn-mini" href="package-detail.html?slug=italian-grand-romance#lead">Booking</a>
+              </div>
+              <button class="compare-btn" type="button" data-compare-toggle="true">Bandingkan Paket</button>
+            </div>
+          </article>
+
+          <article class="catalog-card reveal" data-reveal="up" data-region="asia" data-type="corporate" data-budget="31.5" data-days="5" data-package="Japan Executive Immersion">
+            <img src="assets/images/real/cover-japan-executive-immersion.jpg" alt="Japan executive tour" loading="lazy" />
+            <div class="catalog-body">
+              <span class="catalog-tag">Corporate / Executive</span>
+              <h3>Japan Executive Immersion</h3>
+              <p>Tokyo - Kyoto business & leisure blend dengan interpreter, premium commute, dan concierge operational support.</p>
+              <div class="catalog-foot">
+                <strong>Mulai Rp 31.500.000</strong>
+                <a class="btn btn-ghost" href="package-detail.html?slug=japan-executive-immersion">Detail Paket</a>
+                <a class="btn btn-primary btn-mini" href="package-detail.html?slug=japan-executive-immersion#lead">Booking</a>
+              </div>
+              <button class="compare-btn" type="button" data-compare-toggle="true">Bandingkan Paket</button>
+            </div>
+          </article>
+
+          <article class="catalog-card reveal" data-reveal="up" data-region="europe" data-type="family" data-budget="43.8" data-days="9" data-package="Swiss Alpine Signature">
+            <img src="assets/images/real/cover-swiss-alpine-signature.jpg" alt="Swiss alpine luxury" loading="lazy" />
+            <div class="catalog-body">
+              <span class="catalog-tag">Family Signature</span>
+              <h3>Swiss Alpine Signature</h3>
+              <p>Rail pass scenic class, luxury mountain resort, dan aktivitas ramah keluarga dengan itinerary fleksibel.</p>
+              <div class="catalog-foot">
+                <strong>Mulai Rp 43.800.000</strong>
+                <a class="btn btn-ghost" href="package-detail.html?slug=swiss-alpine-signature">Detail Paket</a>
+                <a class="btn btn-primary btn-mini" href="package-detail.html?slug=swiss-alpine-signature#lead">Booking</a>
+              </div>
+              <button class="compare-btn" type="button" data-compare-toggle="true">Bandingkan Paket</button>
+            </div>
+          </article>
+
+          <article class="catalog-card reveal" data-reveal="up" data-region="middle-east" data-type="family" data-budget="24.9" data-days="6" data-package="Dubai Prestige Retreat">
+            <img src="assets/images/real/cover-dubai-prestige-retreat.jpg" alt="Dubai prestige retreat" loading="lazy" />
+            <div class="catalog-body">
+              <span class="catalog-tag">Lifestyle Escape</span>
+              <h3>Dubai Prestige Retreat</h3>
+              <p>Desert lounge evening, yacht dinner, private city transfer, dan akses curated lifestyle experiences.</p>
+              <div class="catalog-foot">
+                <strong>Mulai Rp 24.900.000</strong>
+                <a class="btn btn-ghost" href="package-detail.html?slug=dubai-prestige-retreat">Detail Paket</a>
+                <a class="btn btn-primary btn-mini" href="package-detail.html?slug=dubai-prestige-retreat#lead">Booking</a>
+              </div>
+              <button class="compare-btn" type="button" data-compare-toggle="true">Bandingkan Paket</button>
+            </div>
+          </article>
+
+          <article class="catalog-card reveal" data-reveal="up" data-region="europe" data-type="ultra-private" data-budget="148" data-days="8" data-package="Mediterranean Yacht Week">
+            <img src="assets/images/real/cover-mediterranean-yacht-week.jpg" alt="Mediterranean yacht experience" loading="lazy" />
+            <div class="catalog-body">
+              <span class="catalog-tag">Ultra Private</span>
+              <h3>Mediterranean Yacht Week</h3>
+              <p>Private yacht charter route untuk South of France dan Italian coast dengan personal butler service.</p>
+              <div class="catalog-foot">
+                <strong>Mulai Rp 148.000.000</strong>
+                <a class="btn btn-ghost" href="package-detail.html?slug=mediterranean-yacht-week">Detail Paket</a>
+                <a class="btn btn-primary btn-mini" href="package-detail.html?slug=mediterranean-yacht-week#lead">Booking</a>
+              </div>
+              <button class="compare-btn" type="button" data-compare-toggle="true">Bandingkan Paket</button>
+            </div>
+          </article>
+
+          <article class="catalog-card reveal" data-reveal="up" data-region="europe" data-type="family" data-budget="67.5" data-days="10" data-package="Nordic Aurora Expedition">
+            <img src="assets/images/real/cover-nordic-aurora-expedition.jpg" alt="Scandinavia northern lights" loading="lazy" />
+            <div class="catalog-body">
+              <span class="catalog-tag">Seasonal Exclusive</span>
+              <h3>Nordic Aurora Expedition</h3>
+              <p>Program winter premium untuk mengejar northern lights dengan glass lodge dan private mobility.</p>
+              <div class="catalog-foot">
+                <strong>Mulai Rp 67.500.000</strong>
+                <a class="btn btn-ghost" href="package-detail.html?slug=nordic-aurora-expedition">Detail Paket</a>
+                <a class="btn btn-primary btn-mini" href="package-detail.html?slug=nordic-aurora-expedition#lead">Booking</a>
+              </div>
+              <button class="compare-btn" type="button" data-compare-toggle="true">Bandingkan Paket</button>
+            </div>
+          </article>
+
+          <article class="catalog-card reveal" data-reveal="up" data-region="oceania" data-type="family" data-budget="36.2" data-days="8" data-package="Australia Coastal Family Drive">
+            <img src="assets/images/real/cover-australia-coastal-family-drive.jpg" alt="Australia family road trip" loading="lazy" />
+            <div class="catalog-body">
+              <span class="catalog-tag">Family Explorer</span>
+              <h3>Australia Coastal Family Drive</h3>
+              <p>Road journey dengan family-friendly stop, wildlife reserve access, dan resort tepi pantai.</p>
+              <div class="catalog-foot">
+                <strong>Mulai Rp 36.200.000</strong>
+                <a class="btn btn-ghost" href="package-detail.html?slug=australia-coastal-family-drive">Detail Paket</a>
+                <a class="btn btn-primary btn-mini" href="package-detail.html?slug=australia-coastal-family-drive#lead">Booking</a>
+              </div>
+              <button class="compare-btn" type="button" data-compare-toggle="true">Bandingkan Paket</button>
+            </div>
+          </article>
+
+          <article class="catalog-card reveal" data-reveal="up" data-region="middle-east" data-type="faith" data-budget="44.9" data-days="11" data-package="Umrah Plus Turkiye Signature">
+            <img src="assets/images/real/cover-umrah-plus-turkiye-signature.jpg" alt="Umrah plus turkey premium" loading="lazy" />
+            <div class="catalog-body">
+              <span class="catalog-tag">Faith Journey</span>
+              <h3>Umrah Plus Turkiye Signature</h3>
+              <p>Program ibadah dan city heritage dengan pendampingan leader berpengalaman dan jadwal yang nyaman.</p>
+              <div class="catalog-foot">
+                <strong>Mulai Rp 44.900.000</strong>
+                <a class="btn btn-ghost" href="package-detail.html?slug=umrah-plus-turkiye-signature">Detail Paket</a>
+                <a class="btn btn-primary btn-mini" href="package-detail.html?slug=umrah-plus-turkiye-signature#lead">Booking</a>
+              </div>
+              <button class="compare-btn" type="button" data-compare-toggle="true">Bandingkan Paket</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="compare-dock" id="compareDock" hidden>
+          <div>
+            <p class="compare-label">Package Compare</p>
+            <strong id="compareCount">0 paket dipilih</strong>
+            <p id="compareList">Pilih hingga 3 paket untuk dibandingkan.</p>
+          </div>
+          <button class="btn btn-primary" type="button" id="compareSend">Kirim ke Konsultan</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section departures">
+      <div class="container">
+        <div class="section-head reveal" data-reveal="up">
+          <p class="section-kicker">Upcoming Departures</p>
+          <h2>Jadwal keberangkatan terdekat untuk paket favorit.</h2>
+        </div>
+
+        <div class="departure-table reveal" data-reveal="up">
+          <div class="departure-row departure-head">
+            <span>Paket</span>
+            <span>Periode</span>
+            <span>Seat Tersisa</span>
+            <span>Status</span>
+          </div>
+          <div class="departure-row">
+            <span>Italian Grand Romance</span>
+            <span>12 - 20 April 2026</span>
+            <span>4 seat</span>
+            <span>Tersedia</span>
+          </div>
+          <div class="departure-row">
+            <span>Japan Executive Immersion</span>
+            <span>8 - 12 Mei 2026</span>
+            <span>6 seat</span>
+            <span>Tersedia</span>
+          </div>
+          <div class="departure-row">
+            <span>Swiss Alpine Signature</span>
+            <span>2 - 10 Juni 2026</span>
+            <span>2 seat</span>
+            <span>Hampir penuh</span>
+          </div>
+          <div class="departure-row">
+            <span>Umrah Plus Turkiye Signature</span>
+            <span>15 - 26 Juli 2026</span>
+            <span>10 seat</span>
+            <span>Tersedia</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section comparison">
+      <div class="container comparison-shell reveal" data-reveal="up">
+        <div>
+          <p class="section-kicker">Why Asteria</p>
+          <h2>Mengapa klien premium memilih kami dibanding booking sendiri.</h2>
+        </div>
+        <div class="comparison-grid">
+          <article>
+            <h3>End-to-end handling</h3>
+            <p>Anda tidak perlu mengelola tiket, hotel, transfer, dan perubahan jadwal secara terpisah.</p>
+          </article>
+          <article>
+            <h3>Priority partner access</h3>
+            <p>Kami terhubung ke jaringan partner untuk request room view, early check-in, dan special arrangement.</p>
+          </article>
+          <article>
+            <h3>Risk management</h3>
+            <p>Setiap trip diproteksi oleh contingency plan termasuk alternatif transport dan emergency handling.</p>
+          </article>
+          <article>
+            <h3>Premium documentation</h3>
+            <p>Semua informasi perjalanan disusun ringkas agar mudah dibaca oleh traveler dan asisten pribadi.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container quick-form-shell reveal" data-reveal="up">
+        <div>
+          <p class="section-kicker">Need Concierge Help?</p>
+          <h2>Belum menemukan paket yang pas? Kirim brief Anda.</h2>
+          <p>Tim kami akan kirim konsep itinerary dan estimasi biaya dalam 15 menit.</p>
+        </div>
+
+        <form class="quick-lead-form" data-lead-form="true" data-booking-form="true" data-booking-type="journey_catalog" data-form-type="journey_catalog" data-whatsapp="628119001120" data-api-endpoint="/api/leads">
+          <div class="field">
+            <label for="catalog_name">Nama</label>
+            <input id="catalog_name" name="nama" type="text" placeholder="Nama lengkap" required />
+          </div>
+          <div class="field">
+            <label for="catalog_phone">WhatsApp</label>
+            <input id="catalog_phone" name="whatsapp" type="tel" placeholder="0811 9001 120" required />
+          </div>
+          <div class="field full">
+            <label for="catalog_needs">Rencana perjalanan</label>
+            <input id="catalog_needs" name="kebutuhan" type="text" placeholder="Family trip ke Swiss 8 hari, 2 dewasa + 2 anak" required />
+          </div>
+          <button class="btn btn-primary booking-submit" type="submit">Kirim Brief Perjalanan</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html" aria-label="Asteria Voyage">
+          <img class="brand-mark-img" src="assets/logos/asteria-mark.svg" alt="" aria-hidden="true" />
+          <img class="brand-wordmark-img" src="assets/logos/asteria-wordmark.svg" alt="Asteria Voyage" />
+        </a>
+        <p>Premium tour & travel architect untuk leisure, honeymoon, family, dan corporate journey.</p>
+      </div>
+      <div>
+        <h3>Pages</h3>
+        <a href="index.html">Home</a>
+        <a href="journeys.html">Signature Journeys</a>
+        <a href="package-detail.html?slug=italian-grand-romance">Italian Grand Romance</a>
+        <a href="package-detail.html?slug=japan-executive-immersion">Japan Executive Immersion</a>
+      </div>
+      <div>
+        <h3>Kontak</h3>
+        <p>Jakarta, Indonesia</p>
+        <p>+62 21 5091 8801</p>
+        <p>concierge@asteriavoyage.id</p>
+      </div>
+      <div>
+        <h3>Emergency Concierge</h3>
+        <p>24/7 aktif untuk kendala perjalanan.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <small>&copy; 2026 Asteria Voyage. All rights reserved.</small>
+      <small>Terms & Privacy</small>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
+
+
+
+

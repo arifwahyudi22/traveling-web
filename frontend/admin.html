@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin Console | Asteria Voyage</title>
+  <meta name="description" content="Dashboard admin untuk mengelola booking dan chat customer Asteria Voyage." />
+  <meta name="robots" content="noindex,nofollow" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="manifest" href="site.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="admin-page">
+  <div class="page-bg" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="announcement">
+      <p>Admin Console: monitor booking, lead, dan chat customer real-time.</p>
+      <a href="index.html">Kembali ke website</a>
+    </div>
+
+    <div class="nav-shell">
+      <a class="brand" href="index.html" aria-label="Asteria Voyage">
+        <img class="brand-mark-img" src="assets/logos/asteria-mark.svg" alt="" aria-hidden="true" />
+        <img class="brand-wordmark-img" src="assets/logos/asteria-wordmark.svg" alt="Asteria Voyage" />
+      </a>
+
+      <nav class="nav" aria-label="Navigasi utama">
+        <a href="index.html">Home</a>
+        <a href="journeys.html">Paket</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-ghost" href="index.html">View Website</a>
+        <button class="btn btn-primary" type="button" id="adminRefresh">Refresh Data</button>
+      </div>
+
+      <button class="mobile-toggle" id="mobileToggle" type="button" aria-label="Buka menu">Menu</button>
+    </div>
+
+    <nav class="mobile-menu" id="mobileMenu" hidden aria-label="Navigasi mobile">
+      <a href="index.html">Home</a>
+      <a href="journeys.html">Paket</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="inner-hero reveal show">
+      <div class="container inner-hero-shell admin-hero-shell">
+        <p class="eyebrow">Operations Center</p>
+        <h1>Admin panel untuk kelola booking dan chat customer.</h1>
+        <p>Semua data bersifat dummy untuk simulasi flow operasional sebelum deploy production.</p>
+      </div>
+    </section>
+
+    <section class="section admin-summary">
+      <div class="container admin-summary-grid" id="adminSummaryCards">
+        <article class="summary-card"><p>Total Booking</p><strong id="sumBookings">0</strong></article>
+        <article class="summary-card"><p>Booking Baru</p><strong id="sumBookingNew">0</strong></article>
+        <article class="summary-card"><p>Open Chat</p><strong id="sumOpenChats">0</strong></article>
+        <article class="summary-card"><p>Total Lead</p><strong id="sumLeads">0</strong></article>
+      </div>
+    </section>
+
+    <section class="section admin-bookings">
+      <div class="container">
+        <div class="section-head reveal show">
+          <p class="section-kicker">Booking Management</p>
+          <h2>Antrian booking masuk dari seluruh form website.</h2>
+        </div>
+
+        <div class="admin-toolbar">
+          <div class="field">
+            <label for="bookingStatusFilter">Filter status</label>
+            <select id="bookingStatusFilter">
+              <option value="all">Semua status</option>
+              <option value="new">New</option>
+              <option value="in_progress">In Progress</option>
+              <option value="confirmed">Confirmed</option>
+              <option value="cancelled">Cancelled</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="bookingSearch">Cari booking</label>
+            <input id="bookingSearch" type="text" placeholder="nama / whatsapp / paket" />
+          </div>
+          <button class="btn btn-ghost" type="button" id="bookingReload">Muat Ulang</button>
+        </div>
+
+        <div class="admin-table-wrap">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Tanggal</th>
+                <th>Customer</th>
+                <th>Paket / Tipe</th>
+                <th>Kontak</th>
+                <th>Status</th>
+                <th>Aksi</th>
+              </tr>
+            </thead>
+            <tbody id="bookingTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section admin-chat">
+      <div class="container">
+        <div class="section-head reveal show">
+          <p class="section-kicker">Customer Chat</p>
+          <h2>Balas chat customer langsung dari admin.</h2>
+        </div>
+
+        <div class="admin-chat-shell">
+          <aside class="chat-session-list" id="chatSessionList"></aside>
+
+          <article class="chat-conversation">
+            <div class="chat-conversation-head" id="chatConversationHead">
+              <h3>Pilih sesi chat customer</h3>
+              <p>Daftar chat akan terus diperbarui otomatis.</p>
+            </div>
+            <div class="chat-conversation-body" id="chatConversationBody"></div>
+            <form class="chat-reply-form" id="chatReplyForm">
+              <input id="chatReplyInput" type="text" placeholder="Tulis balasan admin..." />
+              <button class="btn btn-primary" type="submit">Kirim</button>
+            </form>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="admin.js" defer></script>
+</body>
+</html>

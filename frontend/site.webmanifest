@@ -1,0 +1,16 @@
+{
+  "name": "Asteria Voyage",
+  "short_name": "Asteria",
+  "description": "Luxury tour and travel concierge Indonesia",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#081824",
+  "theme_color": "#081824",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
